@@ -100,7 +100,6 @@ Die Installation startet mit leeren Plänen und Konten. Es werden keine persönl
 - Das Anlegen oder Anzeigen einer Schicht ist nicht automatisch eine abgeschlossene Kontobuchung. Die Automatik ist anfangs ausgeschaltet.
 - Lokale Tagesänderungen haben Vorrang vor Wiederholungen, Jahreszyklen und externen Kalendereinträgen. Ungeplante Tage gelten nicht automatisch als Freizeit.
 - Separate `profile`-Kennungen sind für Dashboardkarten möglich. Die automatisch erzeugten HA-Entitäten verwenden in dieser Version ausschließlich `default`. Profile sind keine Berechtigungsgrenzen: angemeldete HA-Nutzer können Profile lesen; Schreibzugriffe erfordern Administratorrechte.
-- Diese Veröffentlichung enthält **kein KWGT-/Homescreen-Widget**, keinen Bildfreigabe-Endpunkt und keine fest verdrahtete Swipe-Navigation. Die Dashboard-Kompakt- und Anzeigekarten gehören weiterhin zum Projekt.
 - Die Prognose ist eine Planungsberechnung; unvollständige Kalenderdaten oder spätere Planänderungen beeinflussen sie. Sie ist kein Lohnabrechnungssystem.
 
 ## Dokumentation
