@@ -1,6 +1,6 @@
 # Native Home-Assistant-Entitäten
 
-Die Integration erzeugt Entitäten im Hintergrund, unabhängig davon, ob ein Dashboard geöffnet ist. In Version 1.4.0 beziehen sich alle nativen Entitäten auf das Profil `default`.
+Die Integration erzeugt Entitäten im Hintergrund, unabhängig davon, ob ein Dashboard geöffnet ist. In Version 1.4.1 beziehen sich alle nativen Entitäten auf das Profil `default`.
 
 Die tatsächlichen `entity_id`-Werte können durch frühere Installationen, Umbenennungen oder die Entity Registry abweichen. Unter **Einstellungen → Geräte & Dienste → Entitäten** nach „ShiftDeck“ suchen. Anzeigename und interne Kennung sind in der folgenden Tabelle stabil beschrieben; ein geratener Entity-Name sollte nicht ungeprüft in Automationen übernommen werden.
 

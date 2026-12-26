@@ -15,7 +15,7 @@ Ziel dieses Pakets ist **https://github.com/HomeAssi82VK/shiftdeck**. Es enthäl
 1. Das GitHub-Paket entpacken. Den Projektordner auswählen, in dem `README.md`, `hacs.json` und `custom_components/` direkt nebeneinander liegen.
 2. In GitHub Desktop ein lokales Repository aus diesem Ordner erstellen beziehungsweise hinzufügen.
 3. Die vollständige Änderungsliste einschließlich `.github/` und `.gitignore` prüfen.
-4. Mit einer Nachricht wie `Release ShiftDeck 1.4.0` committen.
+4. Mit einer Nachricht wie `Release ShiftDeck 1.4.1` committen.
 5. Als Remote das neue Repository verwenden und auf den Hauptbranch hochladen. Bei einem über GitHub Desktop angelegten Remote im Veröffentlichungsdialog den richtigen Kontoinhaber und die gewünschte Sichtbarkeit wählen.
 
 ## Alternativ per Git
@@ -26,7 +26,7 @@ Im entpackten Projektordner:
 git init
 git branch -M main
 git add .
-git commit -m "Release ShiftDeck 1.4.0"
+git commit -m "Release ShiftDeck 1.4.1"
 git remote add origin https://github.com/HomeAssi82VK/shiftdeck.git
 git push -u origin main
 ```
@@ -42,12 +42,12 @@ Ein Browser-Upload ist ebenfalls möglich, sofern alle Unterordner einschließli
 - Bei einem anderen Repositorynamen die Links in Manifest, README und dieser Anleitung entsprechend ändern.
 - Die `hacs.json` ist für ein Repository der Kategorie **Integration** vorbereitet.
 
-## Release 1.4.0
+## Release 1.4.1
 
 1. Nach dem Upload die Actions-Prüfungen auf dem Hauptbranch ansehen.
 2. In GitHub **Releases → Draft a new release** öffnen.
-3. Tag **v1.4.0** auf dem geprüften Commit anlegen.
-4. Titel **ShiftDeck 1.4.0** setzen und [RELEASE_NOTES.md](RELEASE_NOTES.md) übernehmen.
+3. Tag **v1.4.1** auf dem geprüften Commit anlegen.
+4. Titel **ShiftDeck 1.4.1** setzen und [RELEASE_NOTES.md](RELEASE_NOTES.md) übernehmen.
 5. Release veröffentlichen. Der mitgelieferte Build-Workflow prüft den Tag gegen die Manifestversion und stellt ein Installations-ZIP als Actions-Artefakt bereit. Er veröffentlicht oder verändert keine Releases automatisch.
 
 GitHubs automatisch erzeugte Source-Archive enthalten das vollständige Repository. Ein schlankes manuelles Installationsarchiv lässt sich auch lokal erzeugen:

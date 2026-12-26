@@ -54,4 +54,4 @@ HACS wird im mitgelieferten GitHub-Workflow gegen das tatsächlich veröffentlic
 
 ## Releases
 
-Manifestversion und JavaScript-Versionskennung gemeinsam ändern. Beispiele, Ressourcenadressen und Änderungsnotizen entsprechend nachziehen. `build_release.py --tag v1.4.0` prüft, ob der Tag zur Manifestversion passt. Das Archiv enthält ausschließlich den Integrationsordner und ist bei identischem Quellstand bytegleich reproduzierbar.
+Manifestversion und JavaScript-Versionskennung gemeinsam ändern. Beispiele, Ressourcenadressen und Änderungsnotizen entsprechend nachziehen. `build_release.py --tag v1.4.1` prüft, ob der Tag zur Manifestversion passt. Das Archiv enthält ausschließlich den Integrationsordner und ist bei identischem Quellstand bytegleich reproduzierbar.

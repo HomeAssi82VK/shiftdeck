@@ -1,5 +1,15 @@
 # Änderungen
 
+## 1.4.1 – 2026-12-26
+
+Vorbereitung der Einreichung in den öffentlichen HACS-Katalog.
+
+- Hassfest-Workflow ergänzt; HACS-Prüfung und Regressionstests bleiben aktiv.
+- Release-Prüfung vergleicht die Frontendversion mit der Manifestversion, statt eine feste Versionsnummer zu verlangen.
+- Englische Haupt-README, deutsche README und Projekt-Unterstützungslink enthalten.
+- Versionsangaben und Ressourcenbeispiele auf 1.4.1 aktualisiert.
+- Keine Änderung an Planung, Profilspeicherung oder Buchungs-/Berechnungslogik.
+
 ## 1.4.0 – 2026-12-26
 
 Öffentliche, datenneutrale Gesamtausgabe auf Basis der bestehenden 1.3.x-Planungs- und Buchungsfunktionen.

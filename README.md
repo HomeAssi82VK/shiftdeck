@@ -6,7 +6,7 @@
 
 ShiftDeck combines an editable shift schedule with local account calculations. Assign shifts in the yearly planner, repeat them at a set interval, or read them from an existing calendar. Work time balances, annual entitlements, and year-end forecasts are calculated from the same saved profile.
 
-**Version 1.4.0 · MIT License · German/English interface · HACS custom repository**
+**Version 1.4.1 · MIT License · German/English interface · HACS custom repository**
 
 ![Schematic ShiftDeck overview with fictional data](docs/images/overview.svg)
 
@@ -80,7 +80,7 @@ The target platform is **Home Assistant Core 2026.8 or later** with a current br
 4. Under **Settings → Dashboards → Resources**, add this resource once as a **JavaScript module**:
 
    ```text
-   /shiftdeck/shiftdeck-card.js?v=1.4.0
+   /shiftdeck/shiftdeck-card.js?v=1.4.1
    ```
 
 5. Add the cockpit as a manual card and start with `demo: false`.

@@ -38,7 +38,7 @@ Der Ordner `config/` ist keine zusätzliche Zwischenebene. Dokumentation, Tests 
 
 Bei UI-verwalteten Ressourcen unter **Einstellungen → Dashboards → Ressourcen** diesen Eintrag anlegen:
 
-- URL: `/shiftdeck/shiftdeck-card.js?v=1.4.0`
+- URL: `/shiftdeck/shiftdeck-card.js?v=1.4.1`
 - Typ: **JavaScript-Modul**
 
 Falls die Ressourcenverwaltung verborgen ist, den erweiterten Modus im HA-Benutzerprofil aktivieren. Bei einer vollständig YAML-verwalteten Ressourcenliste stattdessen in den bereits bestehenden `lovelace:`-Abschnitt integrieren:
@@ -46,7 +46,7 @@ Falls die Ressourcenverwaltung verborgen ist, den erweiterten Modus im HA-Benutz
 ```yaml
 lovelace:
   resources:
-    - url: /shiftdeck/shiftdeck-card.js?v=1.4.0
+    - url: /shiftdeck/shiftdeck-card.js?v=1.4.1
       type: module
 ```
 

@@ -36,7 +36,8 @@ for p in ROOT.rglob('*'):
             check((p.parent/unquote(target)).exists(),f'broken local link in {rel}: {target}')
 m=json.loads((INTEGRATION/'manifest.json').read_text());h=json.loads((ROOT/'hacs.json').read_text())
 check(m['domain']=='shiftdeck','manifest domain mismatch')
-check(m['version']=='1.4.0','manifest version mismatch')
+version=m.get('version','')
+check(isinstance(version,str) and re.fullmatch(r'\d+\.\d+\.\d+',version) is not None,'manifest version must use major.minor.patch')
 check(m['documentation']=='https://github.com/HomeAssi82VK/shiftdeck','documentation URL mismatch')
 check(m['issue_tracker'].endswith('/shiftdeck/issues'),'issue URL mismatch')
 check(m['codeowners']==['@HomeAssi82VK'],'public maintainer mismatch')
@@ -55,7 +56,7 @@ for p in INTEGRATION.rglob('*'):
             check(marker not in s,f'unexpected runtime dependency/data: {p.name}: {marker}')
 for name in ('fonts','widget_api.py','widget_render.py','kwgt.py'):
     check(not (INTEGRATION/name).exists(),f'excluded component present: {name}')
-check("const VERSION='1.4.0'" in js,'frontend version mismatch')
+check(f"const VERSION='{version}'" in js,'frontend version mismatch')
 for p in (ROOT/'examples').glob('*.yaml'):
     s=p.read_text()
     check(not re.search(r'\b(?:10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|172\.(?:1[6-9]|2\d|3[01])\.\d+\.\d+)\b',s),f'private address in example: {p.name}')

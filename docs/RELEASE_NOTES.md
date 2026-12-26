@@ -1,22 +1,26 @@
-# ShiftDeck 1.4.0
+# ShiftDeck 1.4.1
 
-Vollständige öffentliche Ausgabe mit lokaler Schichtplanung, Zeitkonten und Dashboardkarten.
+Maintenance release preparing ShiftDeck for submission to the public HACS catalog.
 
-## Enthalten
+## Changes
 
-- Wochen-, Monats- und Jahresansicht mit Schichtarten, Tagesänderungen und jahresgebundenen Wiederholungen.
-- Arbeitszeitkonten, Jahresansprüche, Zusatzstunden, bezahlte Mehrarbeit und Jahresendprognose.
-- Optionale automatische Buchung abgeschlossener Dienste.
-- Native Sensoren, Binärsensoren und schreibgeschützter Dienstplankalender für `default`.
-- Vollständiges Cockpit, Dreitage-Kompaktkarte und schreibgeschützte 3/5/7-Tage-Anzeige.
-- Deutsche Dokumentation, neutrale YAML-Beispiele, MIT-Lizenz, lokale Regressionstests und GitHub-Workflows.
+- Added the official Hassfest workflow alongside HACS validation and regression tests.
+- Updated release validation to check that the frontend version matches the integration manifest, instead of requiring a fixed version number.
+- Included the English main README, German README, and voluntary project support link.
+- Updated version references and dashboard resource examples to 1.4.1.
 
-## Bereinigung
+Shift planning, profile storage, work time calculations, posting, annual entitlements, and forecasts are unchanged from 1.4.0. No profile migration or balance reset is introduced.
 
-Die Veröffentlichung enthält keine persönlichen HA-Adressen, produktiven Kontostände, Dienstpläne oder privaten Dashboarddateien. Homescreen-/KWGT-Ausgabe, Bildfreigabe-Endpunkte, Widget-Einrichtung und fest verdrahtete Swipe-Navigation wurden entfernt. Die Kompakt-/Anzeigekarten im Dashboard bleiben enthalten.
+## Installation and update
 
-## Installation/Update
+See [README.md](../README.md) or [README_DE.md](../README_DE.md).
 
-`custom_components/shiftdeck/` installieren, `shiftdeck:` in `configuration.yaml` aktivieren, Home Assistant neu starten und die Ressource `/shiftdeck/shiftdeck-card.js?v=1.4.0` als JavaScript-Modul laden. Bestehende Profildateien sichern und beibehalten. Bei einer alten Installation den vollständigen Integrationsordner ersetzen, um entfernte Module nicht mitzuschleppen.
+For a manual update, back up the existing integration folder and `/config/.storage/shiftdeck.profiles`, then replace the complete `custom_components/shiftdeck/` folder and restart Home Assistant. Keep the existing profile store.
 
-Die mitgelieferten lokalen Tests prüfen unter anderem Kontogrenzen, Jahreswechsel, Zusatzbuchungen, konkurrierende Änderungen und das öffentliche Integrations-Setup. Eine laufende Home-Assistant-Installation und die GitHub-/HACS-Workflows sind zusätzlich nach Installation beziehungsweise Veröffentlichung zu prüfen.
+Load the resource once as a JavaScript module:
+
+```text
+/shiftdeck/shiftdeck-card.js?v=1.4.1
+```
+
+Submitting to the HACS catalog does not mean the repository has already been accepted. It remains available as a custom repository while the submission is reviewed.
