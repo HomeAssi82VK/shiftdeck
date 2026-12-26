@@ -132,3 +132,8 @@ Fehler bitte über [GitHub Issues](https://github.com/HomeAssi82VK/shiftdeck/iss
 ## Lizenz
 
 [MIT](LICENSE). Nicht Bestandteil von Home Assistant Core und kein offizielles Home-Assistant-Projekt.
+
+## Projekt unterstützen ☕
+
+Wenn dir Shiftdeck gefällt, kannst du das Projekt freiwillig unterstützen. Die Integration bleibt kostenlos.
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/homeassi82vk)
