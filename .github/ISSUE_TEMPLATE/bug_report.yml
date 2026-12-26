@@ -1,0 +1,48 @@
+name: Fehler melden
+description: Ein reproduzierbarer Fehler in ShiftDeck
+title: "[Fehler] "
+body:
+  - type: markdown
+    attributes:
+      value: "Bitte ausschließlich bereinigte oder fiktive Daten verwenden. Keine Zugangsdaten, privaten Profildateien oder vollständigen Logs anhängen."
+
+  - type: input
+    id: version
+    attributes:
+      label: ShiftDeck-Version
+    validations:
+      required: true
+
+  - type: input
+    id: ha-version
+    attributes:
+      label: Home-Assistant-Core-Version
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Schritte zum Nachstellen
+      description: Ein kleines fiktives Beispiel ist ausreichend.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Erwartetes Ergebnis
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Tatsächliches Ergebnis
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Bereinigte Meldungen oder Screenshots
