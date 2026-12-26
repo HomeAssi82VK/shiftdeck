@@ -1,6 +1,10 @@
 {
   "domain": "shiftdeck",
   "name": "ShiftDeck",
+  "categories": [
+    "helpers",
+    "productivity_information.calendars_todos"
+  ],
   "codeowners": [
     "@HomeAssi82VK"
   ],
