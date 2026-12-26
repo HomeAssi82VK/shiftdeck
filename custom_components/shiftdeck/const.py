@@ -1,0 +1,2 @@
+"""ShiftDeck constants."""
+DOMAIN = "shiftdeck"

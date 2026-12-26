@@ -1,0 +1,25 @@
+title: Schichtplanung
+views:
+  - title: Dienstplan
+    path: dienstplan
+    icon: mdi:calendar-clock
+    panel: true
+    cards:
+      - type: custom:shiftdeck-card
+        profile: default
+        view: week
+        demo: false
+        time_display: clean
+  - title: Übersicht
+    path: uebersicht
+    icon: mdi:view-dashboard
+    cards:
+      - type: custom:shiftdeck-compact-card
+        profile: default
+      - type: custom:shiftdeck-display-card
+        profile: default
+        layout: auto
+        days: 5
+        show_times: true
+        show_allowances: true
+        show_forecast: true

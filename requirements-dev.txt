@@ -1,0 +1,2 @@
+# Only the repository-file validator needs this package. Runtime has no pip dependencies.
+PyYAML>=6.0.2,<7

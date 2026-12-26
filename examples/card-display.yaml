@@ -1,0 +1,7 @@
+type: custom:shiftdeck-display-card
+profile: default
+layout: auto
+days: 5
+show_times: true
+show_allowances: true
+show_forecast: true

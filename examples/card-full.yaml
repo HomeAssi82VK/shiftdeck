@@ -1,0 +1,5 @@
+type: custom:shiftdeck-card
+profile: default
+view: week
+demo: false
+time_display: clean
