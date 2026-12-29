@@ -1,5 +1,5 @@
 # Nur für eine YAML-verwaltete Ressourcenliste; mit bestehenden Einträgen zusammenführen.
 lovelace:
   resources:
-    - url: /shiftdeck/shiftdeck-card.js?v=1.4.1
+    - url: /shiftdeck/shiftdeck-card.js?v=1.4.2
       type: module

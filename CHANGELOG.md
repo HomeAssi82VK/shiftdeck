@@ -1,5 +1,15 @@
 # Änderungen
 
+## 1.4.2 – 2026-12-29
+
+Korrekturen aus dem HACS-Review.
+
+- Runtime-Profilereignis mit `@callback` markiert, damit HA den Listener im Ereignisloop ausführt und native Entitäten nach dem Speichern sofort aktualisiert werden.
+- Der erzeugte Dienstplankalender berücksichtigt `calendar_enabled`; eine gespeicherte, aber deaktivierte Quelle wird nicht mehr abgerufen.
+- Regressionen mit echtem Executor und strikter Thread-Grenze ergänzt; beide ursprünglichen Fehler werden dadurch erkannt.
+- Separaten CI-Test mit echtem Home Assistant Core 2026.12.3, Ereignisbus und Service-Registry ergänzt.
+- Keine Änderung am Kontenmodell oder der Buchungs-/Prognoseberechnung; keine Profilmigration.
+
 ## 1.4.1 – 2026-12-26
 
 Vorbereitung der Einreichung in den öffentlichen HACS-Katalog.

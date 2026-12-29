@@ -7,7 +7,7 @@ TESTS=[
  'test_finance.py','test_auto_annual_v110.py','test_v120_yearend.py',
  'test_v130_paid_repeat.py','test_v132_forecast_consistency.py',
  'test_v1313_atomic_booking.py','test_v1313_runtime_refresh.py',
- 'test_public_setup.py',
+ 'test_public_setup.py','test_v142_review.py',
 ]
 for name in TESTS:
     subprocess.run([sys.executable,str(ROOT/'tests'/name)],cwd=ROOT,check=True)

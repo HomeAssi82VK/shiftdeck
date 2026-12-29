@@ -1,9 +1,9 @@
-/* ShiftDeck 1.4.1 - calendar powered shift cockpit, no external dependencies.
+/* ShiftDeck 1.4.2 - calendar powered shift cockpit, no external dependencies.
  * Copyright 2026. MIT License.
  */
 (() => {
   'use strict';
-  const VERSION='1.4.1';
+  const VERSION='1.4.2';
   const E = value => String(value ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
   const pad = n => String(n).padStart(2, '0');
   const dkey = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;

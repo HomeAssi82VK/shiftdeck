@@ -3,6 +3,7 @@ from __future__ import annotations
 import logging
 import copy
 from datetime import timedelta, datetime, date
+from homeassistant.core import callback
 from homeassistant.util import dt as dt_util
 from homeassistant.helpers.event import async_track_time_interval
 from .schedule import resolve, events_index, start_end
@@ -30,6 +31,7 @@ class ShiftDeckRuntime:
         self._cancel.append(self.hass.bus.async_listen('shiftdeck_profile_updated',self._on_updated))
         await self.refresh()
 
+    @callback
     def _on_updated(self,event):
         if event.data.get('profile')==self.profile:self.hass.async_create_task(self.refresh(force=True))
 

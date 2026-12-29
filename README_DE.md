@@ -4,7 +4,7 @@
 
 ShiftDeck verbindet einen bearbeitbaren Dienstplan mit einer lokalen Kontenberechnung. Schichten werden im Jahresplaner eingetragen, als Serie wiederholt oder aus einem vorhandenen Kalender gelesen. Arbeitszeitkonto, Jahresansprüche und Jahresendprognose werden aus demselben gespeicherten Profil berechnet.
 
-**Version 1.4.1 · MIT-Lizenz · Oberfläche Deutsch/Englisch · HACS-Custom-Repository**
+**Version 1.4.2 · MIT-Lizenz · Oberfläche Deutsch/Englisch · HACS-Custom-Repository**
 
 ![Schematische ShiftDeck-Übersicht mit fiktiven Angaben](docs/images/overview.svg)
 
@@ -76,7 +76,7 @@ Zielplattform ist **Home Assistant Core ab 2026.8** mit einem aktuellen Browser.
 4. Unter **Einstellungen → Dashboards → Ressourcen** einmal diese Ressource als **JavaScript-Modul** eintragen:
 
    ```text
-   /shiftdeck/shiftdeck-card.js?v=1.4.1
+   /shiftdeck/shiftdeck-card.js?v=1.4.2
    ```
 
 5. Das Cockpit als manuelle Karte hinzufügen und mit `demo: false` beginnen.

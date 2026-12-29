@@ -4,7 +4,7 @@
 
 1. Prüfen, ob `/config/custom_components/shiftdeck/manifest.json` und `shiftdeck-card.js` vorhanden sind.
 2. Sicherstellen, dass `shiftdeck:` in `configuration.yaml` steht und HA danach neu gestartet wurde.
-3. Im angemeldeten Browser `/shiftdeck/shiftdeck-card.js?v=1.4.1` auf derselben HA-Adresse aufrufen. Erwartet wird JavaScript, keine HTML-Challenge und kein 404.
+3. Im angemeldeten Browser `/shiftdeck/shiftdeck-card.js?v=1.4.2` auf derselben HA-Adresse aufrufen. Erwartet wird JavaScript, keine HTML-Challenge und kein 404.
 4. Ressourcentyp **JavaScript-Modul** prüfen und eine doppelte alte `/local/`-Ressource entfernen.
 5. Browser/Companion-Ansicht neu laden. Bei Reverse Proxy zusätzlich lokal im Heimnetz testen.
 

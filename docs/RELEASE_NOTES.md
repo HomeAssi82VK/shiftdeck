@@ -1,26 +1,26 @@
-# ShiftDeck 1.4.1
+# ShiftDeck 1.4.2
 
-Maintenance release preparing ShiftDeck for submission to the public HACS catalog.
+Fixes the two runtime issues identified during HACS review.
 
-## Changes
+## Fixes
 
-- Added the official Hassfest workflow alongside HACS validation and regression tests.
-- Updated release validation to check that the frontend version matches the integration manifest, instead of requiring a fixed version number.
-- Included the English main README, German README, and voluntary project support link.
-- Updated version references and dashboard resource examples to 1.4.1.
+- Marked the profile update listener with `@callback`, keeping it on the Home Assistant event loop so saves can trigger immediate native entity refreshes without a thread-safety error.
+- Applied `calendar_enabled` to the generated shift calendar, matching the runtime. A retained calendar selection no longer causes external calendar requests while the source is disabled.
 
-Shift planning, profile storage, work time calculations, posting, annual entitlements, and forecasts are unchanged from 1.4.0. No profile migration or balance reset is introduced.
+## Tests
 
-## Installation and update
+- Added executor-aware regressions with a strict event-loop boundary and a real ShiftDeck day-save operation.
+- Added calendar toggle coverage, including retained selections, absent enable flags, and local shifts.
+- Added a separate GitHub Actions job using real Home Assistant Core 2026.12.3, its event bus, and its service registry. Check the linked workflow run for its actual result.
 
-See [README.md](../README.md) or [README_DE.md](../README_DE.md).
+Time-account calculations, ledger structure, and stored profile format are unchanged. No balance reset or profile migration is introduced.
 
-For a manual update, back up the existing integration folder and `/config/.storage/shiftdeck.profiles`, then replace the complete `custom_components/shiftdeck/` folder and restart Home Assistant. Keep the existing profile store.
+## Update
 
-Load the resource once as a JavaScript module:
+See [README.md](../README.md) or [README_DE.md](../README_DE.md). Back up the integration and `/config/.storage/shiftdeck.profiles`, replace the complete integration folder, and restart Home Assistant. Keep the existing profile store.
+
+Load this resource once as a JavaScript module:
 
 ```text
-/shiftdeck/shiftdeck-card.js?v=1.4.1
+/shiftdeck/shiftdeck-card.js?v=1.4.2
 ```
-
-Submitting to the HACS catalog does not mean the repository has already been accepted. It remains available as a custom repository while the submission is reviewed.

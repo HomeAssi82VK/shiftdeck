@@ -2,7 +2,7 @@
 
 ## Von einer manuellen Installation
 
-Den vollständigen neuen Ordner `custom_components/shiftdeck/` verwenden. Ein Backup der bisherigen Installation und von `.storage/shiftdeck.profiles` vorher sichern. Danach nur die neue Ressource `/shiftdeck/shiftdeck-card.js?v=1.4.1` laden und HA neu starten.
+Den vollständigen neuen Ordner `custom_components/shiftdeck/` verwenden. Ein Backup der bisherigen Installation und von `.storage/shiftdeck.profiles` vorher sichern. Danach nur die neue Ressource `/shiftdeck/shiftdeck-card.js?v=1.4.2` laden und HA neu starten.
 
 Die Profilstruktur, Domain, Speicherkennung und vorhandenen Buchungs-/Berechnungsfunktionen bleiben kompatibel zur enthaltenen 1.3.x-Basis. Die native Entitätskennung verwendet weiterhin `default`. Es wird kein produktiver Plan mitgeliefert und keine bestehende Profildatei absichtlich zurückgesetzt.
 

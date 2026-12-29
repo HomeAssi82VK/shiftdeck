@@ -21,7 +21,11 @@ ws.async_register_command=lambda *args:None
 ws.ActiveConnection=object
 sys.modules['homeassistant.components.websocket_api']=ws
 comp.websocket_api=ws
-core=types.ModuleType('homeassistant.core');core.HomeAssistant=object;sys.modules['homeassistant.core']=core
+core=types.ModuleType('homeassistant.core');core.HomeAssistant=object
+def callback(function):
+    setattr(function,'_hass_callback',True)
+    return function
+core.callback=callback;sys.modules['homeassistant.core']=core
 helpers=types.ModuleType('homeassistant.helpers');helpers.__path__=[];sys.modules['homeassistant.helpers']=helpers
 storage=types.ModuleType('homeassistant.helpers.storage');storage.Store=object;sys.modules['homeassistant.helpers.storage']=storage
 typing=types.ModuleType('homeassistant.helpers.typing');typing.ConfigType=dict;sys.modules['homeassistant.helpers.typing']=typing

@@ -49,7 +49,7 @@ class ShiftDeckCalendar(CalendarEntity):
         stop=end_date.astimezone(tz).date() if isinstance(end_date,datetime) else end_date
         if (stop-begin).days>400:stop=begin+timedelta(days=400)
         profile=hass.data[DOMAIN]['data'].get('default',default_profile())
-        source=profile.get('settings',{}).get('calendar_entity','')
+        source=(profile.get('settings',{}).get('calendar_entity','') if profile.get('settings',{}).get('calendar_enabled') else '')
         events=[]
         if source and not source.startswith('calendar.shiftdeck'):
             try:
